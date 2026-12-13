@@ -1,6 +1,10 @@
 # Irish Stew
 ## [Recette d'origine](https://www.marmiton.org/recettes/recette_irish-stew_51844.aspx)
 
+- 15 - 30 minutes d'épluchages
+- 2 x 1h de cuisson
+
+
 ## Ingrédients
 - Sel
 - Poivre
@@ -18,13 +22,10 @@
 2. Nappez le fond d'une cocotte avec de l'huile et sur feu vif faites dorer de chaque côté les morceaux de viande.
 3. Coupez les oignons et les carottes en quartiers, ajoutez à la viande et tournez.
 4. Ajoutez bouillon sel et poivre
-5. Laissez mijoter à petit feu pendant 1h
+5. Laissez mijoter à petit feu pendant **1h**
 6. Ajoutez les pommes de terre
-7. Refaire cuire 1h
-8. Quand la viande est cuite, retirer le jus de cuisson, le dégraisser quand il est refroidu puis reverser dans la cocotte avec beuure persil et ciboulette
-
-## Recette Thermomix
-1. **x sec/yy°C/vitesse z**
+7. Refaire cuire **1h**
+8. Quand la viande est cuite, retirer le jus de cuisson, le dégraisser quand il est refroidu puis reverser dans la cocotte avec beurre persil et ciboulette
 
 ## Modifications
 - 1kg d'épaule d'agneau
