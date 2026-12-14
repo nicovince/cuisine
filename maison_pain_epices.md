@@ -14,7 +14,7 @@
 
 ### Pour l'assemblage et la décoration
 - 300 à 400g de sucre glace
-- 2 blancs d'oeufs
+- 2 blancs d'oeufs _[faire des helenettes avec les jaunes](helenettes.md)_
 
 ## Recette
 ### Pain d'épices
@@ -51,6 +51,7 @@
 
 ## Modifications
 - Utiliser des pics à brochette pour faire des poutres intérieur et aider le ciment
+- [utilisation des jaunes avec des helenettes](helenettes.md)
 
 
 ## [Retour](./)
